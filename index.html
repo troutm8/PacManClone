@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+  <title>Moose on the Loose</title>
+  <meta name="description" content="A maze-chase arcade game: help the moose munch every twig while bears and wolves give chase.">
+  <meta name="theme-color" content="#000000">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Moose Loose">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon-192.png">
+  <link rel="apple-touch-icon" href="icons/icon-180.png">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div id="app">
+    <div id="toolbar" class="ui">
+      <button id="btn-pause" aria-label="Pause" title="Pause (P)">&#10074;&#10074;</button>
+      <button id="btn-sound" aria-label="Sound on/off" title="Sound (M)">&#9835;</button>
+      <button id="btn-dpad" aria-label="Show or hide the on-screen pad" title="On-screen pad">&#10010;</button>
+    </div>
+    <div id="stage"><canvas id="screen" aria-label="Moose on the Loose game screen"></canvas></div>
+    <div id="dpad" class="ui" aria-hidden="true">
+      <button data-dir="UP" class="up" aria-label="Up">&#9650;</button>
+      <button data-dir="LEFT" class="left" aria-label="Left">&#9664;</button>
+      <button data-dir="RIGHT" class="right" aria-label="Right">&#9654;</button>
+      <button data-dir="DOWN" class="down-btn" aria-label="Down">&#9660;</button>
+    </div>
+  </div>
+  <script src="js/font.js"></script>
+  <script src="js/mazes.js"></script>
+  <script src="js/sprites.js"></script>
+  <script src="js/audio.js"></script>
+  <script src="js/input.js"></script>
+  <script src="js/game.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
